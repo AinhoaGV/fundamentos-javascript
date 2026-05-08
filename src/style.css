@@ -23,3 +23,12 @@ button{
     background-color: #0e2758;
   }
 }
+.todo-item{
+  margin-bottom: 1rem;
+}
+.todo-item input {
+  border:none;
+}
+.todo-item input.editable{
+  border:1px solid #cccccc;
+}
